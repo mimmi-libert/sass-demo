@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Svenska Aralsjösällskapet</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Scripts -->
+    <script src="select-language.js" defer></script>
+    <script src="toggle-menu.js" defer></script>
+    <script src="scroll-header.js" defer></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="sr-only"
+      >Hoppa till det huvudsakliga innehållet</a
+    >
+    <div class="site-wrapper">
+      <header class="site-header full-width">
+        <div class="site-header__inner inner-width">
+          <a href="index.html" class="site-header__logo"
+            ><img
+              src="./assets/images/SASS__logo-dark-blue.png"
+              alt="Svenska Aralsjösällskapet"
+          /></a>
+          <nav class="main-menu">
+            <ul class="main-menu__items">
+              <li>
+                <a
+                  href="./index.html"
+                  class="main-menu__link main-menu__current"
+                  aria-current="page"
+                  >Hem</a
+                >
+              </li>
+              <li>
+                <a href="./aral-sea.html" class="main-menu__link">
+                  Om Aralsjön</a
+                >
+              </li>
+              <li>
+                <a href="./about-our-work.html" class="main-menu__link"
+                  >Vårt arbete</a
+                >
+              </li>
+              <li>
+                <a href="#" class="main-menu__link">Kontakt</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="menu-buttons">
+            <div class="select-language-wrapper">
+              <button
+                class="select-language"
+                id="languageDropdown"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="languageList"
+              >
+                <svg
+                  width="20"
+                  height="21"
+                  viewBox="0 0 20 21"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9.99 0.5C4.47 0.5 0 4.98 0 10.5C0 16.02 4.47 20.5 9.99 20.5C15.52 20.5 20 16.02 20 10.5C20 4.98 15.52 0.5 9.99 0.5ZM16.92 6.5H13.97C13.6565 5.26161 13.1931 4.06611 12.59 2.94C14.4141 3.568 15.9512 4.83172 16.92 6.5ZM10 2.54C10.83 3.74 11.48 5.07 11.91 6.5H8.09C8.52 5.07 9.17 3.74 10 2.54ZM2.26 12.5C2.1 11.86 2 11.19 2 10.5C2 9.81 2.1 9.14 2.26 8.5H5.64C5.56 9.16 5.5 9.82 5.5 10.5C5.5 11.18 5.56 11.84 5.64 12.5H2.26ZM3.08 14.5H6.03C6.35 15.75 6.81 16.95 7.41 18.06C5.58455 17.4344 4.04674 16.17 3.08 14.5ZM6.03 6.5H3.08C4.04674 4.82995 5.58455 3.56561 7.41 2.94C6.80688 4.06611 6.34346 5.26161 6.03 6.5ZM10 18.46C9.17 17.26 8.52 15.93 8.09 14.5H11.91C11.48 15.93 10.83 17.26 10 18.46ZM12.34 12.5H7.66C7.57 11.84 7.5 11.18 7.5 10.5C7.5 9.82 7.57 9.15 7.66 8.5H12.34C12.43 9.15 12.5 9.82 12.5 10.5C12.5 11.18 12.43 11.84 12.34 12.5ZM12.59 18.06C13.19 16.95 13.65 15.75 13.97 14.5H16.92C15.9512 16.1683 14.4141 17.432 12.59 18.06ZM14.36 12.5C14.44 11.84 14.5 11.18 14.5 10.5C14.5 9.82 14.44 9.16 14.36 8.5H17.74C17.9 9.14 18 9.81 18 10.5C18 11.19 17.9 11.86 17.74 12.5H14.36Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span class="selected"
+                  >Language
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.47133 10.4713C8.34631 10.5963 8.17677 10.6665 8 10.6665C7.82322 10.6665 7.65368 10.5963 7.52867 10.4713L3.75733 6.7C3.69366 6.6385 3.64287 6.56494 3.60793 6.48361C3.57299 6.40227 3.5546 6.31479 3.55383 6.22627C3.55306 6.13775 3.56993 6.04996 3.60345 5.96803C3.63697 5.8861 3.68647 5.81167 3.74907 5.74907C3.81166 5.68648 3.8861 5.63697 3.96803 5.60345C4.04996 5.56993 4.13775 5.55307 4.22627 5.55384C4.31479 5.5546 4.40227 5.573 4.4836 5.60793C4.56494 5.64287 4.6385 5.69366 4.7 5.75734L8 9.05734L11.3 5.75734C11.4257 5.6359 11.5941 5.5687 11.7689 5.57022C11.9437 5.57174 12.1109 5.64185 12.2345 5.76546C12.3581 5.88906 12.4283 6.05627 12.4298 6.23107C12.4313 6.40587 12.3641 6.57427 12.2427 6.7L8.47133 10.4713Z"
+                      fill="#000022"
+                    />
+                  </svg>
+                </span>
+              </button>
+              <ul
+                class="select-language__options"
+                id="languageList"
+                role="listbox"
+              >
+                <li><a href="index-en.html">English</a></li>
+                <li><a href="index.html">Svenska</a></li>
+              </ul>
+            </div>
+            <button
+              aria-label="Open and close menu"
+              class="main-menu-button"
+              id="responsive-menu-button"
+              aria-expanded="false"
+            >
+              <svg
+                width="36"
+                height="25"
+                viewBox="0 0 36 25"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M2 24.5H34C35.1 24.5 36 23.6 36 22.5C36 21.4 35.1 20.5 34 20.5H2C0.9 20.5 0 21.4 0 22.5C0 23.6 0.9 24.5 2 24.5ZM2 14.5H34C35.1 14.5 36 13.6 36 12.5C36 11.4 35.1 10.5 34 10.5H2C0.9 10.5 0 11.4 0 12.5C0 13.6 0.9 14.5 2 14.5ZM0 2.5C0 3.6 0.9 4.5 2 4.5H34C35.1 4.5 36 3.6 36 2.5C36 1.4 35.1 0.5 34 0.5H2C0.9 0.5 0 1.4 0 2.5Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <div id="responsive-menu">
+              <div class="responsive-menu__inner">
+                <nav>
+                  <ul class="responsive-menu__items">
+                    <li>
+                      <a
+                        href="./index.html"
+                        class="responsive-menu__link responsive-menu__current"
+                        >Hem</a
+                      >
+                    </li>
+                    <li>
+                      <a href="aral-sea.html" class="responsive-menu__link"
+                        >Om Aralsjön</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="about-our-work.html"
+                        class="responsive-menu__link"
+                      >
+                        Vårt arbete</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="responsive-menu__link">Kontakt</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div id="overlay" class="overlay hidden"></div>
+      <main id="main-content">
+        <section class="hero full-width">
+          <div class="hero__inner inner-width">
+            <div class="hero__content">
+              <h1 class="sr-only">Svenska Aralsjösällskapet</h1>
+              <h2>
+                För miljö, demokrati och hållbar utveckling i Centralasien.
+              </h2>
+              <p>
+                Vi ökar kunskapen i Sverige och världen om situationen i
+                Aralsjöområdet.
+              </p>
+              <div class="section__buttons">
+                <a class="button button--blue" href="/about-our-work.html"
+                  >Vårt arbete</a
+                >
+                <a class="button button--white" href="#">Bli medlem</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about full-width">
+          <div class="about__inner inner-width">
+            <div class="about__content">
+              <hgroup>
+                <h2>Om Aralsjön</h2>
+                <p>En av vår tids största miljökatastrofer</p>
+              </hgroup>
+              <p>
+                Aralsjöns uttorkning är en av vår tids största miljökatastrofer,
+                orsakad av mänsklig överanvändning av vattenresurser i
+                Centralasien. Idag återstår endast den nordliga delen, Lilla
+                Aralsjön, som får tillrinning och kan producera fisk. Övriga
+                delar är för salta för liv. Miljön runt de tidigare
+                strandlinjerna har förvandlats till öken, där arbetslöshet,
+                sjukdom och fattigdom breder ut sig. Vindar sprider giftigt damm
+                från intorkade bekämpningsmedel, vilket förorenar mark, luft och
+                vatten.
+              </p>
+              <p>
+                Svenska Aralsjösällskapet (SASS) arbetar för att sprida kunskap
+                om katastrofen och främja utveckling i regionen.
+              </p>
+              <div class="section__buttons">
+                <a class="button button--blue" href="/aral-sea.html"
+                  >Mer om Aralsjön</a
+                >
+                <a class="button button--transparent" href="#"
+                  >Våra nyhetsbrev</a
+                >
+              </div>
+            </div>
+            <figure>
+              <img
+                src="./assets/images/SASS__map-of-aral-sea.png"
+                alt="Karta över Aralsjöns maritim gräns mellan 1960 och 2017. Sedan dess har havet minskat till en bråkdel av sin ursprungliga storlek."
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section class="membership full-width">
+          <div class="membership__inner inner-width">
+            <div class="membership__content">
+              <h2>Bli medlem!</h2>
+              <p>Fler medlemmar innebär större möjligheter.</p>
+              <p>
+                Vi önskar oss fler medlemmar i 25-årspresent. Är vi fler växer
+                vårt viktiga kontaktnät och Aralsjösällskapet får in pengar som
+                främst går till avgifter för hemsidan och våra möten. Arbete och
+                föreläsningar sker helt ideellt.
+              </p>
+              <a href="#" class="button button--white">Bli medlem</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="news full-width">
+          <div class="news__inner inner-width">
+            <h2>Aktuellt hos SASS</h2>
+            <div class="news__content">
+              <div class="news__articles">
+                <article class="news__latest-post">
+                  <header class="news__latest-post__header">
+                    <img
+                      src="./assets/images/SASS-article-image.png"
+                      alt="Podcast cover for [R]öster - Östsällskapet discussing culture, politics and society in the East"
+                    />
+                    <p class="category">Inlägg</p>
+                    <h3>Klimatfrågor och miljöarbete i Aralsjöområdet</h3>
+                  </header>
+                  <p class="news__latest-post__excerpt">
+                    I det senaste avsnittet av [R]öster samtalar Östsällskapets
+                    värdar Amanda Sonesson och Maja Soomägi med Bo Libert,
+                    ordförande för Svenska Aralsjösällskapet och med en lång
+                    karriär bakom sig med fokus på lantbruk, miljö och
+                    klimatfrågor i Östeuropa och Centralasien. Samtalet berör
+                    framförallt arbetet med klimat och miljöfrågor i
+                    Centralasien och kring Aralsjön, som sedan 1960-talet
+                    förlorat cirka 80 procent av sin ursprungliga volym, och
+                    räknas som en av världens värsta klimatkatastrofer.
+                  </p>
+                  <a href="#" class="small-button">Lyssna på intervjun</a>
+                </article>
+                <article class="news__latest-post">
+                  <header class="news__latest-post__header">
+                    <p class="category">Artikel</p>
+                    <h3>Tärningen är kastad i Samarkand</h3>
+                    <a class="author" href="#">Av Bo Libert</a>
+                  </header>
+                  <p class="news__latest-post__excerpt">
+                    <strong
+                      >Flera stormakter uppvaktar länderna i Centralasien i hopp
+                      om ett djupare samarbete. Nu senast hölls ett högnivå-möte
+                      med EU-kommissionens ordförande Ursula von der Leyen på
+                      plats. </strong
+                    ><br />
+                  </p>
+                  <p>
+                    I mitt tidigare arbete på FN har jag i möjligaste mån
+                    försökt undvika stora konferenser där målet är att lösa de
+                    globala frågorna. Mitt arbete och intresse var inriktat på
+                    mer lokala problem. Men i förra veckan deltog jag i en
+                    klimatkonferens i Samarkand som organiserades av den
+                    uzbekiska regeringen.
+                  </p>
+                  <a href="#" class="small-button">Läs hela artikeln här</a>
+                </article>
+                <article class="news__latest-post">
+                  <header class="news__latest-post__header">
+                    <img
+                      src="./assets/images/SASS-article-image-2.png"
+                      alt="Earth viewed from space showing the Aral Sea region"
+                    />
+                    <p class="category">Inlägg</p>
+                    <h3>
+                      Sustainable Development and Sustainability Science Course
+                    </h3>
+                  </header>
+                  <p class="news__latest-post__excerpt">
+                    The Master of Science level academic course Sustainable
+                    Development and Sustainability Science (SDSS) starts the 19
+                    February 2025. The online course has been developed by the
+                    Swedish Aral Sea Society in cooperation with Uzbek academic
+                    research colleagues and gives an overarching introduction to
+                    the Sustainable Development challenges and a scientific view
+                    on how to approach them.
+                  </p>
+                  <a href="#" class="small-button">Kursinformation</a>
+                </article>
+              </div>
+              <div class="news__archive">
+                <form
+                  action="/search"
+                  method="get"
+                  class="news-archive__search-form"
+                  role="search"
+                  aria-label="Search news archive"
+                >
+                  <label for="search" class="sr-only"
+                    >Search news archive</label
+                  >
+                  <input
+                    type="search"
+                    id="search"
+                    name="q"
+                    placeholder="Sök..."
+                    class="news-archive__search-input"
+                    aria-describedby="search-help"
+                  />
+                  <div id="search-help" class="sr-only">
+                    Search through our news archive
+                  </div>
+                  <button
+                    type="submit"
+                    class="news-archive__search-button"
+                    aria-label="Search for previous posts"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="25"
+                      height="25"
+                      viewBox="0 0 25 25"
+                      fill="none"
+                    >
+                      <path
+                        d="M17.4217 15.3487H16.3299L15.9429 14.9756C17.3442 13.3504 18.1143 11.2754 18.1127 9.12952C18.1127 7.3528 17.5858 5.61597 16.5987 4.13868C15.6116 2.66139 14.2086 1.50998 12.5672 0.830056C10.9257 0.150133 9.11944 -0.0277664 7.37686 0.318856C5.63427 0.665477 4.03361 1.52105 2.77727 2.77739C1.52094 4.03372 0.665363 5.63439 0.318741 7.37697C-0.0278808 9.11956 0.150018 10.9258 0.829941 12.5673C1.50986 14.2088 2.66127 15.6118 4.13857 16.5988C5.61586 17.5859 7.35268 18.1128 9.12941 18.1128C11.3545 18.1128 13.3999 17.2974 14.9755 15.943L15.3486 16.33V17.4218L22.2588 24.3182L24.3181 22.2589L17.4217 15.3487ZM9.12941 15.3487C5.68812 15.3487 2.91022 12.5708 2.91022 9.12952C2.91022 5.68824 5.68812 2.91033 9.12941 2.91033C12.5707 2.91033 15.3486 5.68824 15.3486 9.12952C15.3486 12.5708 12.5707 15.3487 9.12941 15.3487Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </button>
+                </form>
+                <h3>Senaste inläggen</h3>
+                <ul>
+                  <li>
+                    <a href="#" class="news-archive__post"
+                      >Klimatfrågor och miljöarbete i Aralsjöområdet</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="news-archive__post"
+                      >Tärningen är kastad i Samarkand</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="news-archive__post"
+                      >Sustainable Development and Sustainablitiy Science
+                      Course</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="news-archive__post"
+                      >Miljö, politik och utveckling i Centralasien</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="news-archive__post">SASS Nyhetsbrev</a>
+                  </li>
+                </ul>
+                <a href="#" class="news-archive__link"
+                  >Till arkivet
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <path
+                      d="M14.707 7.29308C14.6148 7.19757 14.5044 7.12139 14.3824 7.06898C14.2604 7.01657 14.1292 6.98898 13.9964 6.98783C13.8636 6.98668 13.7319 7.01198 13.609 7.06226C13.4861 7.11254 13.3745 7.18679 13.2806 7.28069C13.1867 7.37458 13.1125 7.48623 13.0622 7.60913C13.0119 7.73202 12.9866 7.8637 12.9877 7.99648C12.9889 8.12926 13.0165 8.26048 13.0689 8.38249C13.1213 8.50449 13.1975 8.61483 13.293 8.70708L15.586 11.0001H6C5.73478 11.0001 5.48043 11.1054 5.29289 11.293C5.10536 11.4805 5 11.7349 5 12.0001C5 12.2653 5.10536 12.5197 5.29289 12.7072C5.48043 12.8947 5.73478 13.0001 6 13.0001H15.586L13.293 15.2931C13.1108 15.4817 13.01 15.7343 13.0123 15.9965C13.0146 16.2587 13.1198 16.5095 13.3052 16.6949C13.4906 16.8803 13.7414 16.9855 14.0036 16.9878C14.2658 16.99 14.5184 16.8892 14.707 16.7071L18.707 12.7071C18.8945 12.5196 18.9998 12.2652 18.9998 12.0001C18.9998 11.7349 18.8945 11.4806 18.707 11.2931L14.707 7.29308Z"
+                      fill="#004C59"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="full-width">
+        <div class="footer__inner inner-width">
+          <div class="footer__logo footer__logo-desktop">
+            <a href="index.html" class="site-footer__logo"
+              ><img
+                src="./assets/images/SASS__logo-standing-white.png"
+                alt="Svenska Aralsjösällskapet"
+            /></a>
+          </div>
+          <div class="footer__content">
+            <div class="footer__links">
+              <nav class="quicklinks">
+                <h2>Om oss</h2>
+                <ul>
+                  <li><a href="#">Vårt arbete</a></li>
+                  <li><a href="#">Om Aralsjön</a></li>
+                  <li><a href="#">Bli medlem</a></li>
+                </ul>
+              </nav>
+              <nav class="quicklinks">
+                <h2>Läs mer</h2>
+                <ul>
+                  <li><a href="#">Aktuellt på SASS</a></li>
+                  <li><a href="#">Våra artiklar</a></li>
+                  <li><a href="#">Våra nyhetsbrev</a></li>
+                </ul>
+              </nav>
+              <nav class="quicklinks">
+                <h2>Kontakt</h2>
+                <ul>
+                  <li><a href="#">Kontakta oss</a></li>
+                  <li><a href="#">Vår styrelse</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="footer__copyright">
+              <div class="footer__logo footer__logo-mobile">
+                <a href="index.html" class="site-footer__logo"
+                  ><img
+                    src="./assets/images/SASS-final-logo-emblem.png"
+                    alt="Svenska Aralsjösällskapet"
+                /></a>
+              </div>
+              <p>
+                Organisationsnummer:
+                <strong class="footer__organisation-number">817606-8818</strong>
+              </p>
+              <span>© 2025 Svenska Aralsjösällskapet</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

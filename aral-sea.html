@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om Aralsjön - Svenska Aralsjösällskapet</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Scripts -->
+    <script src="select-language.js" defer></script>
+    <script src="toggle-menu.js" defer></script>
+    <script src="scroll-header.js" defer></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="sr-only"
+      >Hoppa till det huvudsakliga innehållet</a
+    >
+    <div class="site-wrapper">
+      <header class="site-header full-width">
+        <div class="site-header__inner inner-width">
+          <a href="index.html" class="site-header__logo"
+            ><img
+              src="./assets/images/SASS__logo-dark-blue.png"
+              alt="Svenska Aralsjösällskapet"
+          /></a>
+          <nav class="main-menu">
+            <ul class="main-menu__items">
+              <li>
+                <a href="./index.html" class="main-menu__link">Hem</a>
+              </li>
+              <li>
+                <a
+                  href="./aral-sea.html"
+                  class="main-menu__link main-menu__current"
+                  aria-current="page"
+                >
+                  Om Aralsjön</a
+                >
+              </li>
+              <li>
+                <a href="./about-our-work.html" class="main-menu__link"
+                  >Vårt arbete</a
+                >
+              </li>
+              <li>
+                <a href="#" class="main-menu__link">Kontakt</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="menu-buttons">
+            <div class="select-language-wrapper">
+              <button
+                class="select-language"
+                id="languageDropdown"
+                aria-label="Select language"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="languageList"
+              >
+                <svg
+                  width="20"
+                  height="21"
+                  viewBox="0 0 20 21"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9.99 0.5C4.47 0.5 0 4.98 0 10.5C0 16.02 4.47 20.5 9.99 20.5C15.52 20.5 20 16.02 20 10.5C20 4.98 15.52 0.5 9.99 0.5ZM16.92 6.5H13.97C13.6565 5.26161 13.1931 4.06611 12.59 2.94C14.4141 3.568 15.9512 4.83172 16.92 6.5ZM10 2.54C10.83 3.74 11.48 5.07 11.91 6.5H8.09C8.52 5.07 9.17 3.74 10 2.54ZM2.26 12.5C2.1 11.86 2 11.19 2 10.5C2 9.81 2.1 9.14 2.26 8.5H5.64C5.56 9.16 5.5 9.82 5.5 10.5C5.5 11.18 5.56 11.84 5.64 12.5H2.26ZM3.08 14.5H6.03C6.35 15.75 6.81 16.95 7.41 18.06C5.58455 17.4344 4.04674 16.17 3.08 14.5ZM6.03 6.5H3.08C4.04674 4.82995 5.58455 3.56561 7.41 2.94C6.80688 4.06611 6.34346 5.26161 6.03 6.5ZM10 18.46C9.17 17.26 8.52 15.93 8.09 14.5H11.91C11.48 15.93 10.83 17.26 10 18.46ZM12.34 12.5H7.66C7.57 11.84 7.5 11.18 7.5 10.5C7.5 9.82 7.57 9.15 7.66 8.5H12.34C12.43 9.15 12.5 9.82 12.5 10.5C12.5 11.18 12.43 11.84 12.34 12.5ZM12.59 18.06C13.19 16.95 13.65 15.75 13.97 14.5H16.92C15.9512 16.1683 14.4141 17.432 12.59 18.06ZM14.36 12.5C14.44 11.84 14.5 11.18 14.5 10.5C14.5 9.82 14.44 9.16 14.36 8.5H17.74C17.9 9.14 18 9.81 18 10.5C18 11.19 17.9 11.86 17.74 12.5H14.36Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span class="selected"
+                  >Language
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.47133 10.4713C8.34631 10.5963 8.17677 10.6665 8 10.6665C7.82322 10.6665 7.65368 10.5963 7.52867 10.4713L3.75733 6.7C3.69366 6.6385 3.64287 6.56494 3.60793 6.48361C3.57299 6.40227 3.5546 6.31479 3.55383 6.22627C3.55306 6.13775 3.56993 6.04996 3.60345 5.96803C3.63697 5.8861 3.68647 5.81167 3.74907 5.74907C3.81166 5.68648 3.8861 5.63697 3.96803 5.60345C4.04996 5.56993 4.13775 5.55307 4.22627 5.55384C4.31479 5.5546 4.40227 5.573 4.4836 5.60793C4.56494 5.64287 4.6385 5.69366 4.7 5.75734L8 9.05734L11.3 5.75734C11.4257 5.6359 11.5941 5.5687 11.7689 5.57022C11.9437 5.57174 12.1109 5.64185 12.2345 5.76546C12.3581 5.88906 12.4283 6.05627 12.4298 6.23107C12.4313 6.40587 12.3641 6.57427 12.2427 6.7L8.47133 10.4713Z"
+                      fill="#000022"
+                    />
+                  </svg>
+                </span>
+              </button>
+              <ul
+                class="select-language__options"
+                id="languageList"
+                role="listbox"
+              >
+                <li><a href="index-en.html">English</a></li>
+                <li><a href="index.html">Svenska</a></li>
+              </ul>
+            </div>
+            <button
+              aria-label="Open main menu"
+              aria-expanded="false"
+              class="main-menu-button"
+              id="responsive-menu-button"
+            >
+              <svg
+                width="36"
+                height="25"
+                viewBox="0 0 36 25"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M2 24.5H34C35.1 24.5 36 23.6 36 22.5C36 21.4 35.1 20.5 34 20.5H2C0.9 20.5 0 21.4 0 22.5C0 23.6 0.9 24.5 2 24.5ZM2 14.5H34C35.1 14.5 36 13.6 36 12.5C36 11.4 35.1 10.5 34 10.5H2C0.9 10.5 0 11.4 0 12.5C0 13.6 0.9 14.5 2 14.5ZM0 2.5C0 3.6 0.9 4.5 2 4.5H34C35.1 4.5 36 3.6 36 2.5C36 1.4 35.1 0.5 34 0.5H2C0.9 0.5 0 1.4 0 2.5Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <div id="responsive-menu">
+              <div class="responsive-menu__inner">
+                <nav>
+                  <ul>
+                    <li><a href="#">Bli medlem</a></li>
+                    <li><a href="#">Nyhetsbrev</a></li>
+                    <li><a href="#">Artiklar</a></li>
+                    <li><a href="#">Kontakta oss</a></li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="site-header-gradient"></div>
+      </header>
+      <div id="overlay" class="overlay hidden"></div>
+      <main id="main-content">
+        <section class="subpage-main full-width">
+          <div class="subpage-main__inner inner-width">
+            <div class="subpage-main__content">
+              <div class="hgroup">
+                <h1>Om Aralsjön</h1>
+                <h2>En av vår tids största miljökatastrofer</h2>
+              </div>
+              <p class="strong">
+                Aralsjöns uttorkning är ett monumentalt dråpslag mot naturen,
+                orsakat av människan och en rovdrift av begränsade
+                vattenresurser i Centralasien. Svenska Aralsjösällskapet arbetar
+                för att sprida information om Aralsjön som är en av världens
+                största miljökatastrofer.
+              </p>
+              <p>
+                Aralsjön var fram till 1960-talet en av de största insjöarna på
+                vår planet. Den ligger i västra Centralasien, mellan Kazakstan
+                och Uzbekistan och har en lång historia. För 50 år sedan var
+                Aralsjön den fjärde största insjön på jorden, 12 gånger så stor
+                som Vänern. Sedan dess har mer än hälften av sjöns yta och mer
+                än två tredjedelar av dess vatten försvunnit och lämnat kvar mil
+                efter mil av uttorkad, saltbemängd sjöbotten. Det beror på att
+                en storskalig bomullsodling med enorma bevattningsanläggningar
+                tvingades fram för att Sovjetunionen skulle bli självförsörjande
+                på bomull. Vattnet togs från de två floder som rinner ut i
+                Aralsjön, där ursprungligen 1/3 av vattnet kom från floden Syr
+                Darya och 2/3 från Amu Darya. Genom systematisk avledning av
+                flodernas vatten till ytterst ineffektiva
+                bevattningsanläggningar förlorade Aralsjön nästan hela sin
+                vattentillförsel (98%). Detta ledde till att Aralsjön snabbt
+                torkade ut.
+              </p>
+              <p>
+                Idag är sjön uppdelad i fem mindre sjöar. Endast den nordligaste
+                ”Lilla Aralsjön” får nu tillrinning av vatten och kan åter
+                producera fisk. De övriga sjöarna har en så hög salthalt att de
+                inte kan innehålla något liv. Situationen för de människor och
+                djurarter som lever runt de forna Aralsjöstränderna blir allt
+                värre. De fem sjöarna fortsätter att torka ut. Många av oss har
+                sett de märkliga och skrämmande bilderna av stora fiskebåtar som
+                strandat och blivit kvar i en väldig sandöken. De mänskliga
+                tragedier som följer i katastrofens spår har inte visats lika
+                tydligt. Arbetslöshet, fattigdom och sjukdom har tagit över i de
+                forna blomstrande kustlandskapen. Stora mängder av intorkat
+                salt, gödnings- och bekämpningsmedel som ansamlats under flera
+                årtionden sprids idag med vinden och har på så sätt förgiftat
+                marken, luften och grundvattnet. Fisket har försvunnit, fabriker
+                har lagts ner, skolorna och sjukvården har utarmats.
+              </p>
+              <p>
+                Vi vet ännu inte hela vidden av skadorna på ekosystemen eller
+                vilka effekter de haft på livsmedel, dricksvatten och
+                utbredningen av sjukdomar, som följer i fattigdomens och
+                miljöförstöringens spår. Kvinnor och barn drabbas hårdast.
+                Barnadödligheten tillhör den högsta i hela forna Sovjetunionen.
+                Få barn föds idag helt friska och välskapta. Praktiskt taget
+                alla småbarn är anemiska. Anemi är också vanligt hos gravida
+                kvinnor och därför är förlossningarna ofta komplicerade.
+              </p>
+              <p>
+                Aralsjöns uttorkning är en av vår tids bittraste dråpslag mot
+                naturen, orsakat av människan själv. Den visar svidande tydligt
+                konsekvenserna av att kortsiktigt försöka att exploatera naturen
+                för ekonomisk vinning. De beslut som ledde till katastrofen
+                måste ersättas av beslut som ger tillbaka Aralsjöområdets
+                invånare deras hälsa och möjligheter att åter försörja sig av de
+                en gång så produktiva ekosystemen.
+              </p>
+              <div class="section__buttons">
+                <a class="button button--blue" href="#">Mer om Aralsjön</a>
+                <a class="button button--transparent" href="#"
+                  >Våra nyhetsbrev</a
+                >
+              </div>
+            </div>
+            <figure>
+              <img
+                src="./assets/images/SASS__map-of-aral-sea.png"
+                alt="Karta över Aralsjöns maritim gräns mellan 1960 och 2017. Sedan dess har havet minskat till en bråkdel av sin ursprungliga storlek."
+              />
+            </figure>
+          </div>
+        </section>
+        <section class="subpage-secondary">
+          <div class="subpage-secondary__full full-width">
+            <div class="subpage-secondary__inner inner-width">
+              <div class="hgroup">
+                <h3>Matnyttig fakta</h3>
+                <h4>Mer om Aralsjöregionen och Centralasien</h4>
+              </div>
+              <div class="subpage-secondary__card">
+                <ul class="list-facts-items">
+                  <li class="fact-item">
+                    Med den nya presidenten i Uzbekistan har de fem länderna
+                    kommit varandra politiskt närmare. Det praktiska samarbetet
+                    kunde dock vara betydligt bättre utvecklat.
+                  </li>
+                  <li class="fact-item">
+                    I regionen talar man gärna om hållbar utveckling, förnybara
+                    energikällor mm. Men Uzbekistan använder fortfarande enormt
+                    mycket vatten för bevattning och Kazakstan är en av de
+                    länder i världen som har mest CO2-utsläpp per capita.
+                  </li>
+                  <li class="fact-item">
+                    Regionen blir allt intressantare geopolitiskt. Ryssland,
+                    Kina, USA, Europa och i viss mån Turkiet vill ha inflytande.
+                    Kina långt framme med investeringar i flera av länderna.
+                    Investeringar i Sidenvägen (Belt and road) med det
+                    långsiktiga målet att har snabbare transporter till Europa
+                    är ett fokus.
+                  </li>
+                </ul>
+                <div class="subpage-secondary__card__negative">
+                  <h5 class="fact-title fact-title--negative">
+                    Negativ utveckling
+                  </h5>
+                  <ul class="list-facts-items__negative">
+                    <li class="fact-item fact-item--negative">
+                      Med den nya presidenten i Uzbekistan har de fem länderna
+                      kommit varandra politiskt närmare. Det praktiska
+                      samarbetet kunde dock vara betydligt bättre utvecklat.
+                    </li>
+                    <li class="fact-item fact-item--negative">
+                      I regionen talar man gärna om hållbar utveckling,
+                      förnybara energikällor mm. Men Uzbekistan använder
+                      fortfarande enormt mycket vatten för bevattning och
+                      Kazakstan är en av de länder i världen som har mest
+                      CO2-utsläpp per capita.
+                    </li>
+                    <li class="fact-item fact-item--negative">
+                      Regionen blir allt intressantare geopolitiskt. Ryssland,
+                      Kina, USA, Europa och i viss mån Turkiet vill ha
+                      inflytande. Kina långt framme med investeringar i flera av
+                      länderna. Investeringar i Sidenvägen (Belt and road) med
+                      det långsiktiga målet att har snabbare transporter till
+                      Europa är ett fokus.
+                    </li>
+                  </ul>
+                </div>
+                <div class="subpage-secondary__card__positive">
+                  <h5 class="fact-title fact-title--positive">
+                    Positiva tendenser
+                  </h5>
+                  <ul class="list-facts-items__positive">
+                    <li class="fact-item fact-item--positive">
+                      Med den nya presidenten i Uzbekistan har de fem länderna
+                      kommit varandra politiskt närmare. Det praktiska
+                      samarbetet kunde dock vara betydligt bättre utvecklat.
+                    </li>
+                    <li class="fact-item fact-item--positive">
+                      I regionen talar man gärna om hållbar utveckling,
+                      förnybara energikällor mm. Men Uzbekistan använder
+                      fortfarande enormt mycket vatten för bevattning och
+                      Kazakstan är en av de länder i världen som har mest
+                      CO2-utsläpp per capita.
+                    </li>
+                    <li class="fact-item fact-item--positive">
+                      Regionen blir allt intressantare geopolitiskt. Ryssland,
+                      Kina, USA, Europa och i viss mån Turkiet vill ha
+                      inflytande. Kina långt framme med investeringar i flera av
+                      länderna. Investeringar i Sidenvägen (Belt and road) med
+                      det långsiktiga målet att har snabbare transporter till
+                      Europa är ett fokus.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="membership full-width">
+          <div class="membership__inner inner-width">
+            <div class="membership__content">
+              <h2>Bli medlem!</h2>
+              <p>Fler medlemmar innebär större möjligheter.</p>
+              <p>
+                Vi önskar oss fler medlemmar i 25-årspresent. Är vi fler växer
+                vårt viktiga kontaktnät och Aralsjösällskapet får in pengar som
+                främst går till avgifter för hemsidan och våra möten. Arbete och
+                föreläsningar sker helt ideellt.
+              </p>
+              <a href="#" class="button button--white">Bli medlem</a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="full-width">
+        <div class="footer__inner inner-width">
+          <div class="footer__logo footer__logo-desktop">
+            <a href="index.html" class="site-footer__logo"
+              ><img
+                src="./assets/images/SASS__logo-standing-white.png"
+                alt="Svenska Aralsjösällskapet"
+            /></a>
+          </div>
+          <div class="footer__content">
+            <div class="footer__links">
+              <nav class="quicklinks">
+                <h2>Om oss</h2>
+                <ul>
+                  <li><a href="#">Vårt arbete</a></li>
+                  <li><a href="#">Om Aralsjön</a></li>
+                  <li><a href="#">Bli medlem</a></li>
+                </ul>
+              </nav>
+              <nav class="quicklinks">
+                <h2>Läs mer</h2>
+                <ul>
+                  <li><a href="#">Aktuellt på SASS</a></li>
+                  <li><a href="#">Våra artiklar</a></li>
+                  <li><a href="#">Våra nyhetsbrev</a></li>
+                </ul>
+              </nav>
+              <nav class="quicklinks">
+                <h2>Kontakt</h2>
+                <ul>
+                  <li><a href="#">Kontakta oss</a></li>
+                  <li><a href="#">Vår styrelse</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="footer__copyright">
+              <div class="footer__logo footer__logo-mobile">
+                <a href="index.html" class="site-footer__logo"
+                  ><img
+                    src="./assets/images/SASS-final-logo-emblem.png"
+                    alt="Svenska Aralsjösällskapet"
+                /></a>
+              </div>
+              <p>
+                Organisationsnummer:
+                <strong class="footer__organisation-number">817606-8818</strong>
+              </p>
+              <span>© 2025 Svenska Aralsjösällskapet</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
